@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>객실 예약 및 실시간 견적 | IDINO JEJU</title>
+  <meta name="description" content="제주 아이디노(IDINO) 객실 복수 선택 및 실시간 숙박·워크숍 대관 견적 생성 페이지." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Serif+KR:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- Solid Header -->
+  <header class="site-header site-header--solid">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="IDINO JEJU 메인으로 돌아가기">
+        <span class="brand-logo__main">IDINO</span>
+        <span class="brand-logo__sub">DIGITAL NOMAD · JEJU</span>
+      </a>
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <a href="index.html" class="btn btn--outline btn--sm">랜딩페이지로 돌아가기</a>
+        <a href="tel:064-738-2902" class="btn btn--espresso btn--sm">064-738-2902</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="reserve-page">
+    <div class="container reserve-shell">
+      <div class="section-header section-header--center" style="margin-bottom: 34px;">
+        <div class="eyebrow" style="justify-content: center;">IDINO Reservation &amp; Instant Quote</div>
+        <h1 class="section-title" style="font-size: clamp(1.65rem, 3vw, 2.2rem);">방문 예약 · 실시간 견적 신청</h1>
+        <p class="section-desc">
+          멤버십 등급과 원하시는 객실(복수 선택 가능), 일정을 선택하시면 예상 견적서가 즉시 생성됩니다.
+        </p>
+      </div>
+
+      <div class="reserve-card">
+        <form id="quoteForm" novalidate>
+          <div class="date-grid" style="margin-bottom: 22px;">
+            <div>
+              <label for="guestName" class="form-label">예약자 성함 / 단체명</label>
+              <input type="text" id="guestName" class="form-control" placeholder="홍길동 또는 회사명" required />
+            </div>
+            <div>
+              <label for="guestPhone" class="form-label">연락처</label>
+              <input type="tel" id="guestPhone" class="form-control" placeholder="010-0000-0000" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="membershipTier" class="form-label">멤버십 등급</label>
+            <select id="membershipTier" class="form-control">
+              <option value="partner" selected>제휴 멤버 (일반 제휴 요금)</option>
+              <option value="member">아이디노 멤버십 정회원 (관리비 적용)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <span class="form-label">객실 (복수 선택 가능)</span>
+            <div class="room-checklist" id="roomChecklist">
+              <label class="room-option" data-room-id="creo202">
+                <span class="room-option__left">
+                  <input type="checkbox" name="rooms" value="creo202" data-name="크레오 202" data-cap="2~3인" data-partner="100000" data-member="70000" />
+                  <span>
+                    <span class="room-option__name">크레오 202</span>
+                    <span class="room-option__cap">2~3인</span>
+                  </span>
+                </span>
+                <span class="room-option__price js-option-price">₩100,000/박</span>
+              </label>
+
+              <label class="room-option" data-room-id="creo203">
+                <span class="room-option__left">
+                  <input type="checkbox" name="rooms" value="creo203" data-name="크레오 203" data-cap="2~3인" data-partner="100000" data-member="70000" />
+                  <span>
+                    <span class="room-option__name">크레오 203</span>
+                    <span class="room-option__cap">2~3인</span>
+                  </span>
+                </span>
+                <span class="room-option__price js-option-price">₩100,000/박</span>
+              </label>
+
+              <label class="room-option" data-room-id="creo204">
+                <span class="room-option__left">
+                  <input type="checkbox" name="rooms" value="creo204" data-name="크레오 204" data-cap="2~3인" data-partner="100000" data-member="70000" />
+                  <span>
+                    <span class="room-option__name">크레오 204</span>
+                    <span class="room-option__cap">2~3인</span>
+                  </span>
+                </span>
+                <span class="room-option__price js-option-price">₩100,000/박</span>
+              </label>
+
+              <label class="room-option" data-room-id="copia201">
+                <span class="room-option__left">
+                  <input type="checkbox" name="rooms" value="copia201" data-name="코피아 201" data-cap="4~5인" data-partner="180000" data-member="130000" />
+                  <span>
+                    <span class="room-option__name">코피아 201</span>
+                    <span class="room-option__cap">4~5인</span>
+                  </span>
+                </span>
+                <span class="room-option__price js-option-price">₩180,000/박</span>
+              </label>
+
+              <label class="room-option" data-room-id="comma102">
+                <span class="room-option__left">
+                  <input type="checkbox" name="rooms" value="comma102" data-name="콤마 102" data-cap="7~8인 복층" data-partner="350000" data-member="250000" />
+                  <span>
+                    <span class="room-option__name">콤마 102</span>
+                    <span class="room-option__cap">7~8인 복층</span>
+                  </span>
+                </span>
+                <span class="room-option__price js-option-price">₩350,000/박</span>
+              </label>
+
+              <label class="room-option" data-room-id="fullvenue">
+                <span class="room-option__left">
+                  <input type="checkbox" name="rooms" value="fullvenue" data-name="워크숍 전체 대관" data-cap="전 객실+라운지" data-partner="700000" data-member="700000" />
+                  <span>
+                    <span class="room-option__name">워크숍 전체 대관</span>
+                    <span class="room-option__cap">전 객실 · 수영장 · 라운지</span>
+                  </span>
+                </span>
+                <span class="room-option__price js-option-price">₩700,000/일</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group date-grid">
+            <div>
+              <label for="checkIn" class="form-label">체크인</label>
+              <input type="date" id="checkIn" class="form-control" required />
+            </div>
+            <div>
+              <label for="checkOut" class="form-label">체크아웃</label>
+              <input type="date" id="checkOut" class="form-control" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="guestMemo" class="form-label">메모 (선택)</label>
+            <textarea id="guestMemo" class="form-control" rows="3" placeholder="예: 2인실 요청, 조식 문의, 워크숍 빔프로젝터 사용 여부 등"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--full" style="padding: 16px 24px; font-size: 1rem;">
+            견적 생성하기
+          </button>
+        </form>
+
+        <!-- Generated Quote Sheet -->
+        <section class="quote-result" id="quoteResult" aria-live="polite">
+          <div class="quote-result__title">
+            <span>IDINO 예약 예상 견적서</span>
+            <span id="quoteNightsBadge" class="tag" style="background: var(--bg-cream); color: var(--accent-bronze); font-weight: 700;">1박</span>
+          </div>
+          <div id="quoteMeta" style="font-size: 0.88rem; color: var(--text-cocoa); margin-bottom: 12px; line-height: 1.7;"></div>
+          <div class="quote-lines" id="quoteLines"></div>
+          <div class="quote-total">
+            <span class="quote-total__label">예상 합계 금액</span>
+            <span class="quote-total__amount" id="quoteTotal">₩0</span>
+          </div>
+          <p style="font-size: 0.82rem; color: var(--text-muted); margin-bottom: 18px; line-height: 1.65;">
+            ※ 본 견적서는 사전 확인용 임시 예약 견적이며, 최종 예약 확정은 담당자 확인(064-738-2902) 후 완료됩니다.<br />
+            ※ 입금계좌: 신한은행 100-025-769876 ㈜지앤지어소시에이츠
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+            <button type="button" id="copyQuoteBtn" class="btn btn--espresso btn--sm" style="flex: 1;">견적 내용 복사하기</button>
+            <a href="tel:064-738-2902" class="btn btn--primary btn--sm" style="flex: 1;">전화 예약 확정 (064-738-2902)</a>
+            <button type="button" onclick="window.print()" class="btn btn--outline btn--sm">인쇄 / PDF</button>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

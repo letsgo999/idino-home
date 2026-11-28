@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IDINO JEJU | 제주 펜션형 연수원 · Membership Boutique Stay</title>
+  <meta name="description" content="Imagine, Digital Nomad. 바다, 바람 그리고 푸른 일상과 함께하는 제주 서귀포 펜션형 연수원 IDINO(아이디노). 워케이션 숙박, 기업 워크숍 전체 대관 및 2026-2027 멤버십 안내." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="has-sticky-bar">
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="IDINO JEJU 홈으로">
+        <span class="brand-logo__main">IDINO</span>
+        <span class="brand-logo__sub">DIGITAL NOMAD · JEJU</span>
+      </a>
+
+      <nav class="main-nav" aria-label="주요 메뉴">
+        <a href="#features">아이디노의 특별함</a>
+        <a href="#rooms">추천 객실</a>
+        <a href="#membership">2026-2027 멤버십</a>
+        <a href="#gallery">공간 갤러리</a>
+        <a href="#location">오시는 길</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:064-738-2902" class="header-phone" aria-label="전화 문의 064-738-2902">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          064.738.2902
+        </a>
+        <a href="reserve.html" class="btn btn--primary btn--sm js-booking-link">예약 · 견적 문의</a>
+      </div>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="메뉴 열기" aria-expanded="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__backdrop" id="drawerBackdrop"></div>
+    <div class="mobile-drawer__panel">
+      <div>
+        <div class="mobile-drawer__top">
+          <div>
+            <div style="font-family: var(--font-serif-en); font-size: 1.5rem; font-weight: 600; letter-spacing: 0.14em; color: var(--text-espresso);">IDINO</div>
+            <div style="font-size: 0.74rem; color: var(--text-muted);">제주 펜션형 연수원</div>
+          </div>
+          <button type="button" id="drawerClose" aria-label="메뉴 닫기" style="width: 38px; height: 38px; font-size: 1.5rem; color: var(--text-espresso);">&times;</button>
+        </div>
+        <nav class="mobile-drawer__links">
+          <a href="#features" class="drawer-link">아이디노의 특별함</a>
+          <a href="#rooms" class="drawer-link">추천 객실 4선</a>
+          <a href="#membership" class="drawer-link">2026-2027 멤버십 안내</a>
+          <a href="#gallery" class="drawer-link">공간 갤러리</a>
+          <a href="#location" class="drawer-link">영업시간 및 오시는 길</a>
+        </nav>
+      </div>
+      <div class="mobile-drawer__footer">
+        <a href="reserve.html" class="btn btn--primary btn--full js-booking-link">실시간 견적 · 예약하기</a>
+        <a href="tel:064-738-2902" class="btn btn--outline btn--full">전화 문의 064-738-2902</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="top">
+    <div class="hero__media">
+      <img src="assets/images/photo_01.jpg" alt="산방산과 서귀포 대평리 바다가 펼쳐진 제주 아이디노 펜션형 연수원 전경" />
+      <div class="hero__overlay"></div>
+    </div>
+
+    <div class="container hero__content">
+      <div>
+        <div class="hero__badge">JEJU MEMBERSHIP BOUTIQUE STAY · 펜션형 연수원</div>
+        <p class="hero__tagline-en">Imagine, Digital Nomad</p>
+        <h1 class="hero__title">
+          디지털 노마드,<br />
+          제주를 품다 — IDINO
+        </h1>
+        <p class="hero__subtitle">
+          열심히 살아온 당신의 행복한 내일을 위해.<br />
+          서귀포 대평리 난드르의 바다와 바람, 그리고 푸른 일상이 머무는 프라이빗 펜션형 연수원 제주 아이디노에서 온전한 쉼과 몰입을 경험하세요.
+        </p>
+        <div class="hero__actions">
+          <a href="reserve.html" class="btn btn--primary js-booking-link">방문 예약 · 견적 신청</a>
+          <a href="#rooms" class="btn btn--ghost-light">추천 객실 둘러보기</a>
+        </div>
+      </div>
+
+      <aside class="hero__card" aria-label="아이디노 핵심 안내">
+        <div class="hero__card-label">2026-2027 Season Invitation</div>
+        <p style="font-size: 0.92rem; line-height: 1.65; color: rgba(255,253,249,0.9); margin-bottom: 16px;">
+          “Unique As You Are. You deserve a break.<br />Come and heal the IDINO.”
+        </p>
+        <div class="hero__stats">
+          <div class="hero__stat">
+            <div class="hero__stat-value">65인 한정</div>
+            <div class="hero__stat-label">개인·법인 멤버십 운영</div>
+          </div>
+          <div class="hero__stat">
+            <div class="hero__stat-value">연 38회</div>
+            <div class="hero__stat-label">무기명 숙박 (8회 무료)</div>
+          </div>
+          <div class="hero__stat">
+            <div class="hero__stat-value">오션뷰 풀</div>
+            <div class="hero__stat-label">수영장 · 루프탑 · 라운지</div>
+          </div>
+          <div class="hero__stat">
+            <div class="hero__stat-value">워크숍 대관</div>
+            <div class="hero__stat-label">전 객실 · 세미나 단독 이용</div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Brand Story Quote Strip -->
+  <section class="story-strip">
+    <div class="container story-strip__grid">
+      <div class="story-strip__quote">
+        “Unique As You Are.<br />You deserve a break.”
+        <span>아이디노는 Membership Boutique Stay입니다</span>
+      </div>
+      <div class="story-strip__body">
+        제주 서귀포시 안덕면 대평리 ‘난드르’ 해안가에 자리한 <strong>제주 아이디노(IDINO)</strong>는
+        단순한 숙소를 넘어 일과 휴식, 사색과 교류가 조화롭게 어우러지는 펜션형 연수원입니다.
+        탁 트인 산방산과 제주 바다를 마주한 공간에서 개인 워케이션부터 소규모 가족 여행,
+        기업 임직원 워크숍까지 차분하고 품격 있는 머무름을 선사합니다.
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 Differentiated Features -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Why IDINO Jeju</div>
+        <h2 class="section-title">아이디노만의 차별화된 특징 3가지</h2>
+        <p class="section-desc">
+          제주의 고요한 자연 풍경 위에 워케이션·연수 인프라와 프라이빗 멤버십의 여유를 더했습니다.
+        </p>
+      </div>
+
+      <div class="features-grid">
+        <!-- Feature 1 -->
+        <article class="feature-card">
+          <div class="feature-card__image">
+            <img src="assets/images/photo_04.jpg" alt="폴딩도어 너머 제주 바다와 야외 수영장이 펼쳐진 아이디노 라운지" loading="lazy" />
+            <span class="feature-card__num">01</span>
+          </div>
+          <div class="feature-card__body">
+            <h3 class="feature-card__title">바다와 맞닿은 오션뷰 수영장 &amp; 난드르 힐링 휴양</h3>
+            <p class="feature-card__desc">
+              라운지 폴딩도어를 열면 곧장 이어지는 야외 수영장과 온수 스파, 바비큐 데크, 그리고 파노라마 오션뷰 루프탑 테라스. 번잡한 관광지를 벗어나 대평리 난드르 해안의 고요한 파도 소리와 노을을 오롯이 누릴 수 있습니다.
+            </p>
+            <div class="feature-card__tags">
+              <span class="tag">#오션뷰야외수영장</span>
+              <span class="tag">#루프탑테라스</span>
+              <span class="tag">#대평리난드르</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Feature 2 -->
+        <article class="feature-card">
+          <div class="feature-card__image">
+            <img src="assets/images/photo_03.jpg" alt="북 라이브러리와 대형 원목 워크숍 테이블, 대형 스크린이 갖춰진 아이디노 제주 라운지" loading="lazy" />
+            <span class="feature-card__num">02</span>
+          </div>
+          <div class="feature-card__body">
+            <h3 class="feature-card__title">몰입과 휴식이 공존하는 워케이션 · 연수 인프라</h3>
+            <p class="feature-card__desc">
+              벽면을 채운 큐레이션 북 라이브러리, 대형 원목 워크숍 테이블과 프레젠테이션 스크린, 초고속 Wi-Fi 및 공용 주방까지 완비했습니다. 디지털 노마드의 장기 체류는 물론 기업 세미나와 팀 리트릿에 최적화되어 있습니다.
+            </p>
+            <div class="feature-card__tags">
+              <span class="tag">#북라이브러리라운지</span>
+              <span class="tag">#워크숍·세미나</span>
+              <span class="tag">#초고속Wi-Fi</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Feature 3 -->
+        <article class="feature-card">
+          <div class="feature-card__image">
+            <img src="assets/images/photo_10.jpg" alt="제주 현무암 돌담과 야자수 너머로 보이는 프라이빗 부티크 스테이 아이디노" loading="lazy" />
+            <span class="feature-card__num">03</span>
+          </div>
+          <div class="feature-card__body">
+            <h3 class="feature-card__title">65인 한정 프라이빗 멤버십 부티크 스테이</h3>
+            <p class="feature-card__desc">
+              개인·법인 포함 단 65인 한정 멤버십 운영으로 언제 방문해도 차분하고 정돈된 휴식을 보장합니다. 연 38회 무기명 숙박(크레오 기준 8회 관리비 면제)과 합리적인 회원 관리비, 전체 대관 혜택까지 누릴 수 있습니다.
+            </p>
+            <div class="feature-card__tags">
+              <span class="tag">#65인한정멤버십</span>
+              <span class="tag">#무기명연38회</span>
+              <span class="tag">#법인연수원</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 Recommended Rooms -->
+  <section class="section section--sand" id="rooms">
+    <div class="container">
+      <div class="rooms-topbar">
+        <div class="section-header">
+          <div class="eyebrow">Signature Spaces</div>
+          <h2 class="section-title">추천 숙박룸 4가지</h2>
+          <p class="section-desc">
+            혼자만의 워케이션부터 가족 휴양, 팀 전체 워크숍까지 목적에 맞는 공간을 선택해 보세요.
+          </p>
+        </div>
+
+        <div class="price-switch" role="tablist" aria-label="요금 기준 전환">
+          <button type="button" class="price-switch__btn is-active" data-price-mode="partner" role="tab" aria-selected="true">제휴 멤버 요금</button>
+          <button type="button" class="price-switch__btn" data-price-mode="member" role="tab" aria-selected="false">멤버십 회원가 (관리비)</button>
+        </div>
+      </div>
+
+      <div class="rooms-grid">
+        <!-- Room 1: CREO -->
+        <article class="room-card">
+          <div class="room-card__media">
+            <img src="assets/images/photo_02.jpg" alt="크레오 객실 2층 프라이빗 테라스와 아이디노 외관" />
+            <span class="room-card__badge">BEST 워케이션 · 202·203·204호</span>
+          </div>
+          <div class="room-card__body">
+            <div class="room-card__head">
+              <h3 class="room-card__title">크레오 <span class="room-card__en">CREO</span></h3>
+              <span class="room-card__meta">기준 2~3인실</span>
+            </div>
+            <p class="room-card__desc">
+              프라이빗 오션 발코니와 퀸 침대·모션 베드를 갖춘 아늑한 시그니처 객실입니다. 조용히 노트북을 펼쳐 몰입하기에도, 두세 명이서 서귀포 바다를 바라보며 여유롭게 쉬기에도 가장 사랑받는 타입입니다.
+            </p>
+            <div class="room-card__specs">
+              <span class="tag">202·203·204호</span>
+              <span class="tag">오션뷰 발코니</span>
+              <span class="tag">퀸·모션베드</span>
+              <span class="tag">멤버십 8회 무료 기준</span>
+            </div>
+            <div class="room-card__footer">
+              <div>
+                <div class="room-price__main">
+                  <span class="js-room-price" data-partner="₩100,000" data-member="₩70,000">₩100,000</span>
+                  <span class="room-price__unit">/ 박</span>
+                </div>
+                <div class="room-price__sub js-room-sub" data-partner="멤버십 정회원 관리비 ₩70,000" data-member="제휴 멤버 이용가 ₩100,000 / 박">
+                  멤버십 정회원 관리비 ₩70,000
+                </div>
+              </div>
+              <a href="reserve.html?room=creo202" class="btn btn--espresso btn--sm js-booking-link">예약 · 견적</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Room 2: COPIA -->
+        <article class="room-card">
+          <div class="room-card__media">
+            <img src="assets/images/photo_06.jpg" alt="제주 바다와 야자수가 펼쳐지는 코피아 오션뷰 테라스 풍경" />
+            <span class="room-card__badge">가족 · 소규모 팀 추천 · 201호</span>
+          </div>
+          <div class="room-card__body">
+            <div class="room-card__head">
+              <h3 class="room-card__title">코피아 <span class="room-card__en">COPIA</span></h3>
+              <span class="room-card__meta">기준 4~5인실</span>
+            </div>
+            <p class="room-card__desc">
+              디지털 노마드 팀과 가족 단위 고객을 위해 여유롭게 설계된 넓은 오션 스위트입니다. 퀸 사이즈 침대와 킹사이즈 소파베드, 쾌적한 거실 공간에서 휴식과 소규모 미팅을 편안하게 이어갈 수 있습니다.
+            </p>
+            <div class="room-card__specs">
+              <span class="tag">201호</span>
+              <span class="tag">4~5인 여유 공간</span>
+              <span class="tag">퀸 + 킹 소파베드</span>
+              <span class="tag">장기 체류 추천</span>
+            </div>
+            <div class="room-card__footer">
+              <div>
+                <div class="room-price__main">
+                  <span class="js-room-price" data-partner="₩180,000" data-member="₩130,000">₩180,000</span>
+                  <span class="room-price__unit">/ 박</span>
+                </div>
+                <div class="room-price__sub js-room-sub" data-partner="멤버십 정회원 관리비 ₩130,000" data-member="제휴 멤버 이용가 ₩180,000 / 박">
+                  멤버십 정회원 관리비 ₩130,000
+                </div>
+              </div>
+              <a href="reserve.html?room=copia201" class="btn btn--espresso btn--sm js-booking-link">예약 · 견적</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Room 3: COMMA -->
+        <article class="room-card">
+          <div class="room-card__media">
+            <img src="assets/images/photo_12.jpg" alt="야외 수영장과 바비큐 데크가 어우러진 콤마 복층 스위트 공간" />
+            <span class="room-card__badge">복층 스위트 · 102호</span>
+          </div>
+          <div class="room-card__body">
+            <div class="room-card__head">
+              <h3 class="room-card__title">콤마 <span class="room-card__en">COMMA</span></h3>
+              <span class="room-card__meta">기준 7~8인실 (복층)</span>
+            </div>
+            <p class="room-card__desc">
+              바쁜 일상 속 온전한 쉼표가 되어주는 복층 구조의 프리미엄 대형 스위트입니다. 7~8인이 넉넉하게 머물 수 있어 다가족 여행, 소규모 팀 워크숍, 동료들과의 프라이빗한 밤에 완벽히 어울립니다.
+            </p>
+            <div class="room-card__specs">
+              <span class="tag">102호 복층</span>
+              <span class="tag">7~8인 단체 수용</span>
+              <span class="tag">수영장·데크 인접</span>
+              <span class="tag">프라이빗 스위트</span>
+            </div>
+            <div class="room-card__footer">
+              <div>
+                <div class="room-price__main">
+                  <span class="js-room-price" data-partner="₩350,000" data-member="₩250,000">₩350,000</span>
+                  <span class="room-price__unit">/ 박</span>
+                </div>
+                <div class="room-price__sub js-room-sub" data-partner="멤버십 정회원 관리비 ₩250,000" data-member="제휴 멤버 이용가 ₩350,000 / 박">
+                  멤버십 정회원 관리비 ₩250,000
+                </div>
+              </div>
+              <a href="reserve.html?room=comma102" class="btn btn--espresso btn--sm js-booking-link">예약 · 견적</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Room 4: FULL VENUE WORKSHOP -->
+        <article class="room-card room-card--featured">
+          <div class="room-card__media">
+            <img src="assets/images/photo_03.jpg" alt="기업 워크숍과 연수에 최적화된 아이디노 전체 대관 라운지" />
+            <span class="room-card__badge room-card__badge--accent">기업 연수 · 단독 전체 대관</span>
+          </div>
+          <div class="room-card__body">
+            <div class="room-card__head">
+              <h3 class="room-card__title">워크숍 전체 대관 <span class="room-card__en">FULL VENUE</span></h3>
+              <span class="room-card__meta">전 객실 + 공용 시설</span>
+            </div>
+            <p class="room-card__desc">
+              기업 임원 워크숍, 스타트업 리트릿, 세미나 및 학술 모임을 위한 아이디노 단독 전체 대관입니다. 전 객실(크레오·코피아·콤마)과 1층 북 라운지, 세미나 스크린, 야외 수영장·바비큐 데크를 우리 팀만 자유롭게 이용합니다.
+            </p>
+            <div class="room-card__specs">
+              <span class="tag">전 객실 단독 이용</span>
+              <span class="tag">세미나 라운지 포함</span>
+              <span class="tag">수영장·루프탑 전용</span>
+              <span class="tag">최대 18~22인 권장</span>
+            </div>
+            <div class="room-card__footer">
+              <div>
+                <div class="room-price__main">
+                  <span class="js-room-price" data-partner="₩700,000" data-member="₩700,000">₩700,000</span>
+                  <span class="room-price__unit">/ 일 (멤버십 대관 기준)</span>
+                </div>
+                <div class="room-price__sub">
+                  일반·비회원 법인 대관은 견적 문의 시 맞춤 안내
+                </div>
+              </div>
+              <a href="reserve.html?room=fullvenue" class="btn btn--primary btn--sm js-booking-link">대관 견적 문의</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2026-2027 Membership Invitation Section -->
+  <section class="section section--espresso" id="membership">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">IDINO Membership Invitation</div>
+        <h2 class="section-title">2026-2027 시즌, 아이디노 멤버십에 초대합니다</h2>
+        <p class="section-desc">
+          열심히 살아온 당신, 행복한 내일을 위해 — 바다, 바람 그리고 푸른 일상과 함께하는 제주 휴식처를 1년 내내 나만의 별장처럼 누려보세요.
+        </p>
+      </div>
+
+      <div class="membership-grid">
+        <!-- Left Highlight Card -->
+        <div class="membership-highlight">
+          <span class="membership-highlight__season">2026–2027 SEASON · 65인(법인 포함) 한정</span>
+          <div class="membership-highlight__fee">₩1,000,000</div>
+          <div class="membership-highlight__vat">연회비 (VAT 별도) · 회기 1년</div>
+
+          <ul class="membership-perks">
+            <li><strong>연 38회 무기명 숙박</strong> — 본인뿐 아니라 가족, 임직원, 지인도 함께 이용 가능</li>
+            <li><strong>연 8회 무료 이용 혜택</strong> — 관리비 면제 혜택 포함 (크레오 객실 기준)</li>
+            <li><strong>합리적인 회원 전용 관리비</strong> — 크레오 7만원 · 코피아 13만원 · 콤마 25만원</li>
+            <li><strong>워크숍 전체 대관 특가</strong> — 멤버십 회원 전용 전체 대관료 700,000원</li>
+          </ul>
+
+          <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+            <a href="reserve.html?tier=member" class="btn btn--primary js-booking-link">멤버십 가입 · 이용 문의</a>
+            <a href="tel:064-738-2902" class="btn btn--ghost-light">전화 상담 064-738-2902</a>
+          </div>
+        </div>
+
+        <!-- Right Specification & Bank Info Card -->
+        <div class="membership-table-card">
+          <h3 class="membership-table-card__title">아이디노 멤버십 가입 안내 상세</h3>
+          <div class="info-list">
+            <div class="info-row">
+              <div class="info-row__label">멤버십 회원</div>
+              <div class="info-row__value"><strong>65인 (법인 포함) 한정</strong></div>
+            </div>
+            <div class="info-row">
+              <div class="info-row__label">멤버십 회기</div>
+              <div class="info-row__value">1년 (2026-2027 시즌)</div>
+            </div>
+            <div class="info-row">
+              <div class="info-row__label">연회비</div>
+              <div class="info-row__value">₩1,000,000 (VAT 별도)</div>
+            </div>
+            <div class="info-row">
+              <div class="info-row__label">연숙박</div>
+              <div class="info-row__value">
+                <strong>38회 [무기명]</strong><br />
+                <span style="font-size: 0.86rem; color: var(--text-cocoa);">※ 8회 무료이용 (관리비 면제, CREO 기준)</span>
+              </div>
+            </div>
+            <div class="info-row">
+              <div class="info-row__label">객실 관리비</div>
+              <div class="info-row__value">
+                크레오(2~3인실) 70,000원 · 코피아(4인실) 130,000원 · 콤마(7~8인실, 복층) 250,000원
+              </div>
+            </div>
+            <div class="info-row">
+              <div class="info-row__label">멤버십 대관료</div>
+              <div class="info-row__value"><strong>700,000원</strong> (워크숍 등 전체 대관 기준)</div>
+            </div>
+            <div class="info-row">
+              <div class="info-row__label">멤버십 문의</div>
+              <div class="info-row__value"><a href="tel:064-738-2902" style="font-weight: 700; color: var(--accent-bronze);">064.738.2902</a></div>
+            </div>
+          </div>
+
+          <div class="bank-box">
+            <div>
+              <div class="bank-box__label">공식 입금계좌 · ㈜지앤지어소시에이츠</div>
+              <div class="bank-box__num">신한은행 100-025-769876</div>
+            </div>
+            <button type="button" class="copy-btn js-copy-btn" data-copy="신한은행 100-025-769876 (주)지앤지어소시에이츠">
+              계좌번호 복사
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Photo Gallery -->
+  <section class="section section--cream" id="gallery">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <div class="eyebrow">Atmosphere Gallery</div>
+        <h2 class="section-title">제주의 빛과 바람이 머무는 공간</h2>
+        <p class="section-desc">
+          아이디노의 실제 전경과 라운지, 야외 수영장, 그리고 대평리 난드르 해안의 풍경을 미리 만나보세요. 사진을 클릭하면 크게 볼 수 있습니다.
+        </p>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="gallery-item gallery-item--wide js-lightbox-trigger" data-src="assets/images/photo_04.jpg" data-caption="따뜻한 라운지에서 폴딩도어 너머로 이어지는 오션뷰 야외 수영장">
+          <img src="assets/images/photo_04.jpg" alt="아이디노 라운지에서 바라본 야외 수영장과 바다" loading="lazy" />
+          <figcaption class="gallery-item__caption">라운지 &amp; 오션뷰 야외 수영장</figcaption>
+        </figure>
+
+        <figure class="gallery-item gallery-item--wide js-lightbox-trigger" data-src="assets/images/photo_03.jpg" data-caption="북 라이브러리와 대형 원목 워크숍 테이블이 마련된 IDINO 제주 라운지">
+          <img src="assets/images/photo_03.jpg" alt="아이디노 북 라이브러리 및 워크숍 라운지" loading="lazy" />
+          <figcaption class="gallery-item__caption">IDINO 제주 북 라운지 &amp; 워크숍 테이블</figcaption>
+        </figure>
+
+        <figure class="gallery-item js-lightbox-trigger" data-src="assets/images/photo_12.jpg" alt="야외 수영장과 바비큐 데크" data-caption="선베드, 온수 스파, 바비큐 데크를 갖춘 야외 수영장">
+          <img src="assets/images/photo_12.jpg" alt="야외 수영장 데크와 선베드, 바비큐 공간" loading="lazy" />
+          <figcaption class="gallery-item__caption">수영장 &amp; 바비큐 데크</figcaption>
+        </figure>
+
+        <figure class="gallery-item js-lightbox-trigger" data-src="assets/images/photo_06.jpg" data-caption="서귀포 바다와 야자수가 파노라마로 펼쳐지는 루프탑 테라스">
+          <img src="assets/images/photo_06.jpg" alt="루프탑 오션뷰 테라스" loading="lazy" />
+          <figcaption class="gallery-item__caption">루프탑 오션뷰 테라스</figcaption>
+        </figure>
+
+        <figure class="gallery-item js-lightbox-trigger" data-src="assets/images/photo_08.jpg" data-caption="제주 야자수와 현무암 돌담 위에 자리한 아이디노 본관">
+          <img src="assets/images/photo_08.jpg" alt="야자수와 돌담이 어우러진 아이디노 본관 외관" loading="lazy" />
+          <figcaption class="gallery-item__caption">야자수와 아이디노 본관</figcaption>
+        </figure>
+
+        <figure class="gallery-item js-lightbox-trigger" data-src="assets/images/photo_07.jpg" data-caption="억새와 제주 돌담 너머 고요하게 자리한 아이디노">
+          <img src="assets/images/photo_07.jpg" alt="제주 돌담과 억새 너머 보이는 아이디노 건물" loading="lazy" />
+          <figcaption class="gallery-item__caption">제주 돌담길과 억새 풍경</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hours & Location -->
+  <section class="section" id="location">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Hours &amp; Directions</div>
+        <h2 class="section-title">영업시간 및 오시는 길</h2>
+        <p class="section-desc">
+          서귀포 대평리 난드르 해안도로와 예래생태마을 바닷길 바로 앞에 위치해 있습니다.
+        </p>
+      </div>
+
+      <div class="location-grid">
+        <div class="location-card">
+          <div>
+            <div class="location-block">
+              <div class="location-block__title">Address · 주소</div>
+              <div class="location-block__main">제주특별자치도 서귀포시 안덕면 난드르로21번길 26</div>
+              <div class="location-block__sub" style="display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;">
+                <span>지번: 서귀포시 안덕면 대평리 579-1 (난드르 해안가)</span>
+                <button type="button" class="copy-btn js-copy-btn" data-copy="제주특별자치도 서귀포시 안덕면 난드르로21번길 26">주소 복사</button>
+              </div>
+            </div>
+
+            <div class="location-block">
+              <div class="location-block__title">Operating Hours · 이용 및 문의 시간</div>
+              <div class="hours-pills">
+                <div class="hours-pill">
+                  <div class="hours-pill__label">고객센터 · 예약 문의</div>
+                  <div class="hours-pill__val">매일 09:00 – 21:00</div>
+                </div>
+                <div class="hours-pill">
+                  <div class="hours-pill__label">체크인 / 체크아웃</div>
+                  <div class="hours-pill__val">15:00 입실 / 11:00 퇴실</div>
+                </div>
+                <div class="hours-pill">
+                  <div class="hours-pill__label">대표 전화</div>
+                  <div class="hours-pill__val"><a href="tel:064-738-2902">064-738-2902</a></div>
+                </div>
+                <div class="hours-pill">
+                  <div class="hours-pill__label">주차 안내</div>
+                  <div class="hours-pill__val">전용 주차장 무료 이용</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="location-block">
+              <div class="location-block__title">Access · 주요 거점 이동 시간</div>
+              <p class="location-block__sub">
+                • <strong>제주국제공항</strong>에서 차량 약 55분 (평화로 방면)<br />
+                • <strong>중문관광단지</strong>에서 차량 약 15분 / <strong>산방산·용머리해안</strong> 약 10분<br />
+                • <strong>대평포구 · 박수기정 · 예래생태마을 해안 산책로</strong> 도보권
+              </p>
+            </div>
+          </div>
+
+          <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+            <a href="reserve.html" class="btn btn--primary js-booking-link" style="flex: 1;">방문 예약 · 견적 신청</a>
+            <a href="tel:064-738-2902" class="btn btn--outline" style="flex: 1;">전화 문의하기</a>
+          </div>
+        </div>
+
+        <div class="map-visual-card">
+          <div class="map-visual-card__photo">
+            <img src="assets/images/photo_09.jpg" alt="아이디노 바로 앞 예래생태마을 해안 산책로와 바다 전경" loading="lazy" />
+            <div class="map-visual-card__pin">
+              <div class="map-visual-card__pin-name">제주 아이디노 (IDINO JEJU)</div>
+              <div class="map-visual-card__pin-addr">서귀포시 안덕면 난드르로21번길 26 · 바다 도보 1분</div>
+            </div>
+          </div>
+          <div class="map-visual-card__links">
+            <a href="https://map.naver.com/p/search/%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C%20%EC%95%88%EB%8D%95%EB%A9%B4%20%EB%82%9C%EB%93%9C%EB%A5%B4%EB%A1%9C21%EB%B2%88%EA%B8%B8%2026" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm">네이버 지도로 길찾기</a>
+            <a href="https://map.kakao.com/?q=%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C%20%EC%95%88%EB%8D%95%EB%A9%B4%20%EB%82%9C%EB%93%9C%EB%A5%B4%EB%A1%9C21%EB%B2%88%EA%B8%B8%2026" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm">카카오맵으로 길찾기</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final Reservation CTA Banner -->
+  <section class="cta-banner">
+    <div class="container cta-banner__inner">
+      <div class="eyebrow" style="justify-content: center;">Reservation &amp; Quote</div>
+      <h2 class="section-title">제주의 평온한 하루를 지금 예약해 보세요</h2>
+      <p class="section-desc">
+        희망 날짜와 객실을 선택하면 실시간으로 예상 견적을 확인할 수 있습니다.<br />
+        기업 워크숍 전체 대관 및 2026-2027 멤버십 가입 상담도 편하게 문의해 주세요.
+      </p>
+      <div class="cta-banner__actions">
+        <a href="reserve.html" class="btn btn--primary js-booking-link">실시간 객실 견적 · 예약하기</a>
+        <a href="tel:064-738-2902" class="btn btn--espresso">전화 상담 064-738-2902</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">IDINO</div>
+          <p style="font-size: 0.9rem; color: #E5D6C2; margin-bottom: 10px;">Imagine, Digital Nomad — 디지털 노마드, 제주를 품다</p>
+          <p class="footer-meta">
+            운영법인: ㈜지앤지어소시에이츠 | 제주 아이디노 펜션형 연수원<br />
+            주소: 제주특별자치도 서귀포시 안덕면 난드르로21번길 26 (대평리 579-1)<br />
+            문의전화: 064-738-2902 (매일 09:00 ~ 21:00)
+          </p>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 10px; align-items: flex-start;">
+          <a href="reserve.html" class="btn btn--primary btn--sm js-booking-link">예약 · 견적 페이지 바로가기</a>
+          <a href="http://idinojeju.com/" target="_blank" rel="noopener noreferrer" style="color: #E5D6C2; font-size: 0.86rem; text-decoration: underline;">기존 공식 홈페이지 (idinojeju.com)</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 IDINO JEJU · G&amp;G Associates. All rights reserved.</span>
+        <span>Membership Boutique Stay · Seogwipo, Jeju</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Booking Bar -->
+  <div class="mobile-sticky-bar" aria-label="모바일 빠른 예약 바">
+    <a href="tel:064-738-2902" class="btn btn--outline btn--sm" style="flex: 0.85;">전화 문의</a>
+    <a href="reserve.html" class="btn btn--primary btn--sm js-booking-link" style="flex: 1.5;">객실 견적 · 예약하기</a>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="사진 크게 보기">
+    <button type="button" class="lightbox__close" id="lightboxClose" aria-label="닫기">&times;</button>
+    <div class="lightbox__inner">
+      <img src="" alt="" class="lightbox__img" id="lightboxImg" />
+      <p class="lightbox__caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
